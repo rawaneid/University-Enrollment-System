@@ -7,7 +7,7 @@ GRANT CREATE SESSION TO USER2 WITH ADMIN OPTION;
 -- =============================================
 
 -- Grant SELECT privileges
-GRANT SELECT ON Courses TO USER2;
+GRANT SELECT ON Courses TO USER2 WITH GRANT OPTION;
 GRANT SELECT ON Students TO USER2;
 GRANT SELECT ON Enrollments TO USER2;
 GRANT SELECT ON Enrollments_LOG TO USER2;
